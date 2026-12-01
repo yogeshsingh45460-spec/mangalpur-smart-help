@@ -1,0 +1,89 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    
+    background-color: lightblue;
+
+    color: #123d65;
+}
+
+/* Top Information Bar */
+.top-bar {
+    background: #082f59;
+    color: white;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Main Header */
+.main-header {
+    background: white;
+    padding: 12px 5%;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.brand {
+    font-size: 25px;
+    font-weight: bold;
+    color: #123d65;
+}
+
+.brand span {
+    color: #16865c;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #123d65;
+    font-weight: bold;
+}
+
+.nav-links .active {
+    background: #16865c;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+}
+
+.register-btn {
+    background: #16865c;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+@media(max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
